@@ -1,0 +1,7 @@
+INCOME, EMPLOYMENT,CREDITSCORE,EXISTING LOAN ,LOAN APPROVAL
+high,permanent,good,no,yes
+high,permanent,good,yes,yes
+low,temporary,poor,no,no
+medium,permanent,good,no,yes
+high,permanent,good,no,yes
+medium,permanent,poor,no,no
